@@ -1,0 +1,218 @@
+############################################################
+# Python
+############################################################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytype
+.pytype/
+
+# coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# pyinstaller
+*.spec
+
+# Pycharm
+.idea/
+
+############################################################
+# C++
+############################################################
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.a
+*.out
+*.exe
+*.dll
+
+# Build directories
+build/
+Build/
+bin/
+Bin/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+############################################################
+# Java
+############################################################
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ
+*.iml
+.idea/
+out/
+
+############################################################
+# JavaScript / TypeScript
+############################################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnp.*
+.pnpjs/
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# Vite
+dist/
+.vite/
+
+# Gatsby
+.cache/
+public/
+
+# Angular
+.angular/
+dist/
+
+# ESLint, Prettier
+.eslintcache
+.prettierignore
+.prettiercache
+
+# TypeScript
+*.tsbuildinfo
+
+############################################################
+# Rust
+############################################################
+/target/
+**/*.rs.bk
+
+# Cargo
+Cargo.lock
+.cargo/
+
+############################################################
+# Go (Golang)
+############################################################
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output of `go build`
+*.out
+
+# Go workspace
+bin/
+pkg/
+
+# Modules
+go.sum
+
+# Vendor dir
+vendor/
+
+# IDE/tools
+.idea/
+*.iml
+
+############################################################
+# VS Code
+############################################################
+.vscode/
+.history/
+
+# VS Code extensions
+.code-workspace
+
+############################################################
+# Bazel
+############################################################
+bazel-*
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+bazel-workspace/
+bazel-cache/
+bazel-execroot/
+bazel-*/
+*.runfiles/
+*.runfiles_manifest
+*.runfiles_manifest.proto
+BUILD.bazel~
+WORKSPACE.bazel~
+
+############################################################
+# OS / Editor / Misc
+############################################################
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Vim
+*.swp
+*.swo
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.old
